@@ -6,7 +6,8 @@ next expected date, active trials, and a link to its page on openlandscape.app. 
 - [`obesity.csv`](obesity.csv): Every obesity drug in Phase 2 or later. 102 drugs, 89 of them checked by a person. Same list as https://openlandscape.app/landscapes/obesity
 - [`lung-cancer-nsclc.csv`](lung-cancer-nsclc.csv): Every non-small cell lung cancer (NSCLC) drug in Phase 3 or later. 149 drugs, 88 of them checked by a person. Same list as https://openlandscape.app/landscapes/nsclc
 
-Updated 5 December 2026. Refreshed on the 1st of each month.
+Updated 5 December 2026. Refreshed on the 1st of each month. The same files: [GitHub](https://github.com/theopenlabs/openlandscape-data),
+[Hugging Face](https://huggingface.co/datasets/openlandscape/drug-pipeline-lists), [Kaggle](https://www.kaggle.com/datasets/openlandscape/obesity-and-lung-cancer-drug-pipeline-lists).
 
 ## Columns
 
